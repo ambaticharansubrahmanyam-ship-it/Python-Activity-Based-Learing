@@ -1,1 +1,20 @@
-# Python-Activity-Based-Learing
+Name :AMBATI CHARAN SUBRAHMANYAM SECTION:1 ROLL NUMBER:26000423 BRANCH :CSE
+CASE STUDIES: Attendance Recovery Computation 12
+
+ATM Transaction Sequence Simulation 13
+
+Fuel Consumption and Route Comparison 18
+
+Advanced Numeric Pattern Generator 27
+
+String-Based Examination Answer Evaluation 31
+
+Nested Loop Calendar Generator 37
+
+Student Marks Matrix Analysis 42
+
+Weekly Electricity Consumption Matrix 45
+
+Library Borrowing and Fine Reconciliation 58
+
+Tuple-Based Course Registration Validation 64
